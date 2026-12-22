@@ -1,0 +1,7 @@
+İYİ Kİ ÇALIŞTIM — KURULUM
+
+Bu klasör, ana ekrana eklenebilen web uygulaması dosyalarını içerir.
+
+ÖNEMLİ: Ana ekrana uygulama olarak eklenebilmesi ve çevrimdışı önbelleğin çalışması için dosyaların HTTPS üzerinden yayımlanması gerekir. index.html dosyasını tek başına açmak, PWA kurulumunu etkinleştirmez.
+
+Kayıtlar bu sürümde uygulamayı açtığın tarayıcının yerel depolamasında tutulur. Tarayıcı verilerini silersen kayıtlar silinebilir. Farklı cihazlar arasında otomatik eşitleme yoktur. Düzenli olarak dışa aktarma/yedekleme eklenmesi önerilir.
