@@ -1,6 +1,6 @@
 {
-  "name": "İyi ki çalıştım",
-  "short_name": "İyi ki çalıştım",
+  "name": "YKS Takip Defterim",
+  "short_name": "YKS Takip Defterim",
   "description": "YKS çalışma takip uygulaması",
   "start_url": "./",
   "scope": "./",
